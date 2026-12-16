@@ -23,7 +23,7 @@ DHCP-события и HTTP-загрузки подозрительных фай
 ```
 project/
 ├── analyzer.py
-├── dhcp.pcapng
+├── training.pcap
 ├── requirements.txt
 ├── README.md
 ├── report.json          # генерируется
